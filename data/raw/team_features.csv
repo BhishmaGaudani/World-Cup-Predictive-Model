@@ -1,0 +1,50 @@
+team,fifa_rank,win_prob_pct,confederation,world_cup_wins,elo_estimate
+Argentina,1,9.5,CONMEBOL,3,1900
+France,2,16.2,UEFA,2,1896
+England,3,10.9,UEFA,1,1892
+Brazil,4,8.0,CONMEBOL,5,1888
+Belgium,5,3.5,UEFA,0,1884
+Portugal,6,5.0,UEFA,0,1880
+Netherlands,7,4.0,UEFA,0,1876
+Spain,8,16.0,UEFA,4,1872
+Croatia,9,1.5,UEFA,0,1868
+Italy,10,0.0,UEFA,4,1864
+Germany,12,4.0,UEFA,4,1856
+Mexico,14,1.5,CONCACAF,0,1848
+Colombia,11,1.5,CONMEBOL,0,1860
+Uruguay,13,1.0,CONMEBOL,2,1852
+Switzerland,15,0.8,UEFA,0,1844
+United States,16,1.5,CONCACAF,0,1840
+Japan,17,0.8,AFC,0,1836
+Morocco,14,1.0,CAF,0,1848
+Senegal,20,0.5,CAF,0,1824
+South Korea,22,0.3,AFC,0,1816
+Austria,25,0.3,UEFA,0,1804
+Ecuador,44,0.3,CONMEBOL,0,1728
+Canada,47,0.5,CONCACAF,0,1716
+Tunisia,30,0.2,CAF,0,1784
+Australia,23,0.2,AFC,0,1812
+Norway,40,0.5,UEFA,0,1744
+Sweden,35,0.3,UEFA,0,1764
+Algeria,33,0.2,CAF,0,1772
+Iran,21,0.1,AFC,0,1820
+Turkey,28,0.3,UEFA,0,1792
+Scotland,39,0.1,UEFA,0,1748
+Egypt,37,0.1,CAF,0,1756
+Paraguay,53,0.1,CONMEBOL,0,1692
+Bosnia and Herzegovina,60,0.1,UEFA,0,1664
+South Africa,68,0.1,CAF,0,1632
+Saudi Arabia,55,0.1,AFC,0,1684
+Czech Republic,43,0.2,UEFA,0,1732
+Ghana,61,0.1,CAF,0,1660
+Jordan,91,0.05,AFC,0,1540
+Uzbekistan,110,0.05,AFC,0,1464
+New Zealand,97,0.05,OFC,0,1516
+Qatar,58,0.05,AFC,0,1672
+Haiti,131,0.02,CONCACAF,0,1380
+Cape Verde,79,0.05,CAF,0,1588
+Curacao,141,0.01,CONCACAF,0,1340
+Iraq,72,0.05,AFC,0,1616
+DR Congo,55,0.1,CAF,0,1684
+Panama,76,0.05,CONCACAF,0,1600
+Ivory Coast,41,0.1,CAF,0,1740
